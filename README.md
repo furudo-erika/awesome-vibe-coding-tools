@@ -153,6 +153,12 @@ AI tools designed to assist with writing, optimizing, or understanding database 
 
 ---
 
+## Sandboxes & Isolated Runtimes
+
+Tools that give coding agents an isolated machine or microVM to run in.
+
+*   **[Sandscale](https://sandscale.dev)** - Gives each coding agent (Claude Code, Codex, Cursor) its own Firecracker microVM, used over a remote MCP server, a REST API or a TypeScript SDK.
+
 ## Contributing
 
 Contributions are welcome and encouraged! Help keep this list up-to-date and comprehensive.
