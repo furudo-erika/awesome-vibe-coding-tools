@@ -132,6 +132,7 @@ Broader platforms or cloud services that incorporate significant AI coding assis
 *   **[Google Cloud AI Platform (Vertex AI Codey APIs)](https://cloud.google.com/vertex-ai/docs/generative-ai/code/code-models-overview)** - Google Cloud offers foundation models (Codey APIs) specifically trained for code generation, completion, and chat, which developers can integrate into their own applications or workflows.
 *   **[Azure OpenAI Service](https://azure.microsoft.com/en-us/products/ai-services/openai-service)** - Allows developers to access powerful OpenAI models (like GPT-4) within the Azure ecosystem, enabling the creation of custom AI-powered developer tools and workflows with enterprise-grade security and compliance.
 *   **[Hugging Face](https://huggingface.co/models?pipeline_tag=text-generation&library=transformers&search=code)** - A major platform for AI models. Hosts numerous open-source code generation models (like CodeLlama, StarCoder) that can be used to build custom AI coding tools or run locally.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless Docs MCP + Ed25519 Spend MCP) and OpenAPI 3.0.3 for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with zero crypto-withdrawal endpoints.
 
 ## UI Generation
 
